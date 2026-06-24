@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Montserrat", sans-serif;
+
+  --color-brand-gold: #c59b6c;
+  --color-brand-dark: #0b0a09;
+  --color-brand-clay: #151312;
+  --color-brand-cream: #f4f1eb;
+  
+  --animate-fade-in: fade-in 1s ease-out forwards;
+  --animate-slide-up: slide-up 1s ease-out forwards;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom Scrollbar for Luxury Experience */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0a09;
+}
+::-webkit-scrollbar-thumb {
+  background: #c59b6c;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a87e51;
+}
+
+/* Selection style */
+::selection {
+  background-color: #c59b6c;
+  color: #0b0a09;
+}
+
+/* Custom typographic utilities */
+.text-stroke-gold {
+  -webkit-text-stroke: 1px rgba(197, 155, 108, 0.4);
+  color: transparent;
+}
