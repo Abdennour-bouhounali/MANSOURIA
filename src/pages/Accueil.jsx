@@ -43,12 +43,12 @@ export function HeroSection({ onOpenReserve }) {
     <section className="relative h-screen flex items-center justify-center overflow-hidden bg-[#070605]">
       {/* Cinematic Parallax Background */}
       <div className="absolute inset-0 z-0">
-        <motion.div 
+        <motion.div
           initial={{ scale: 1.15, opacity: 0 }}
           animate={{ scale: 1.02, opacity: 0.8 }}
           transition={{ duration: 2.8, ease: [0.16, 1, 0.3, 1] }}
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-          style={{ backgroundImage: "url('/images/Pasted image (6).png')" }}
+          style={{ backgroundImage: "url('/images/Pasted image (8).png')" }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0b0a09] via-black/55 to-black/35" />
       </div>
@@ -63,7 +63,7 @@ export function HeroSection({ onOpenReserve }) {
 
       {/* Hero Content */}
       <div className="relative max-w-4xl mx-auto text-center px-6 z-20 flex flex-col items-center justify-center h-full pt-16">
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.2, delay: 0.2 }}
@@ -77,7 +77,7 @@ export function HeroSection({ onOpenReserve }) {
 
         <div className="space-y-4 max-w-3xl">
           <h1 className="overflow-hidden">
-            <motion.span 
+            <motion.span
               initial={{ y: "100%" }}
               animate={{ y: 0 }}
               transition={{ duration: 1.4, ease: [0.16, 1, 0.3, 1], delay: 0.4 }}
@@ -86,8 +86,8 @@ export function HeroSection({ onOpenReserve }) {
               Mansouria
             </motion.span>
           </h1>
-          
-          <motion.p 
+
+          <motion.p
             initial={{ opacity: 0, y: 25 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.7 }}
@@ -97,14 +97,14 @@ export function HeroSection({ onOpenReserve }) {
           </motion.p>
         </div>
 
-        <motion.div 
+        <motion.div
           initial={{ scaleX: 0, opacity: 0 }}
           animate={{ scaleX: 1, opacity: 1 }}
           transition={{ duration: 1.5, delay: 0.9 }}
           className="h-[1px] w-28 bg-gradient-to-r from-transparent via-brand-gold/50 to-transparent mx-auto my-6"
         />
 
-        <motion.p 
+        <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1.2, delay: 1.1 }}
@@ -114,13 +114,13 @@ export function HeroSection({ onOpenReserve }) {
         </motion.p>
 
         {/* CTA Buttons with Elegant Hover */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.4, ease: [0.16, 1, 0.3, 1], delay: 1.3 }}
           className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-8 w-full sm:w-auto"
         >
-          <motion.button 
+          <motion.button
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
             onClick={onOpenReserve}
@@ -128,8 +128,8 @@ export function HeroSection({ onOpenReserve }) {
           >
             Réserver une table
           </motion.button>
-          <Link 
-            to="/la-carte" 
+          <Link
+            to="/la-carte"
             className="w-full sm:w-auto border border-white/20 hover:border-brand-gold hover:bg-white/5 text-white hover:text-brand-gold px-10 py-4.5 font-serif text-xs uppercase tracking-widest transition-all duration-300 backdrop-blur-sm rounded-none text-center"
           >
             Découvrir la carte
@@ -140,8 +140,8 @@ export function HeroSection({ onOpenReserve }) {
       {/* Down Scroll Indicator */}
       <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 text-stone-500 z-10 hidden sm:flex">
         <span className="text-[9px] uppercase tracking-[0.25em] font-light">Défiler</span>
-        <motion.div 
-          animate={{ y: [0, 8, 0] }} 
+        <motion.div
+          animate={{ y: [0, 8, 0] }}
           transition={{ repeat: Infinity, duration: 1.8 }}
           className="w-1 h-1.5 rounded-full bg-brand-gold"
         />
@@ -155,9 +155,9 @@ export function MichelinBadgeSection() {
   return (
     <section className="bg-[#0b0a09] py-20 border-b border-brand-gold/10 px-6 relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(230,57,70,0.02)_0%,transparent_60%)] pointer-events-none" />
-      
+
       <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16 relative z-10">
-        <motion.div 
+        <motion.div
           variants={fUp}
           initial="initial"
           whileInView="whileInView"
@@ -169,8 +169,8 @@ export function MichelinBadgeSection() {
             <Award className="w-14 h-14 text-[#e63946] filter drop-shadow-[0_0_10px_rgba(230,57,70,0.3)]" />
           </div>
         </motion.div>
-        
-        <motion.div 
+
+        <motion.div
           variants={fUp}
           initial="initial"
           whileInView="whileInView"
@@ -195,7 +195,7 @@ export function StorySection() {
   return (
     <section className="bg-[#0b0a09] py-28 px-6 md:px-12 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
       {/* Story Narrative */}
-      <motion.div 
+      <motion.div
         variants={fRight}
         initial="initial"
         whileInView="whileInView"
@@ -209,7 +209,7 @@ export function StorySection() {
           Sauvegarder l'âme des recettes oubliées
         </h2>
         <div className="h-[1px] w-20 bg-brand-gold/60" />
-        
+
         <div className="space-y-4 text-stone-200 font-normal text-sm sm:text-base leading-relaxed">
           <p>
             Fondé en 1984 au cœur de Paris, Mansouria est né d’un rêve d'émancipation et de transmission. Devant les banques qui lui refusaient tout crédit, sa fondatrice la Chef ethnologue <strong>Fatéma Hal</strong> a réuni un cercle d’amies pour financer le restaurant sous forme de <strong>tontine solidaire</strong>.
@@ -218,10 +218,10 @@ export function StorySection() {
             Diplômée de l'École Pratique des Hautes Études, elle a consacré sa vie à collecter les traditions orales de femmes cuisinières à travers tout le Maroc. Aujourd’hui, sa fille <strong>Soraya</strong> pérennise cette cuisine historique — comme la légendaire pastilla et la Mourouzia — pour offrir une table authentique et sincère.
           </p>
         </div>
-        
+
         <div className="pt-4">
-          <Link 
-            to="/le-restaurant" 
+          <Link
+            to="/le-restaurant"
             className="inline-flex items-center gap-2 group text-brand-gold hover:text-brand-cream transition-colors font-serif text-sm tracking-wider"
           >
             <span>Découvrir notre philosophie</span>
@@ -231,7 +231,7 @@ export function StorySection() {
       </motion.div>
 
       {/* Frame Visual Overlay */}
-      <motion.div 
+      <motion.div
         variants={fLeft}
         initial="initial"
         whileInView="whileInView"
@@ -240,19 +240,19 @@ export function StorySection() {
       >
         <div className="absolute top-0 left-0 w-full h-full border border-brand-gold/15 -z-10 translate-x-3 translate-y-3" />
         <div className="absolute top-1 left-1 w-full h-full border border-brand-gold/5 -z-10 translate-x-4 translate-y-4 hidden sm:block" />
-        
+
         <div className="overflow-hidden shadow-2xl bg-black">
-          <motion.img 
+          <motion.img
             initial={{ scale: 1.1, filter: "brightness(0.7) contrast(1)" }}
             whileInView={{ scale: 1, filter: "brightness(0.9) contrast(1.05)" }}
             viewport={{ once: true }}
             transition={{ duration: 1.8, ease: [0.16, 1, 0.3, 1] }}
-            src="/images/Pasted image (2).png" 
-            alt="Intérieur traditionnel marocain Le Mansouria" 
+            src="/images/Pasted image (2).png"
+            alt="Intérieur traditionnel marocain Le Mansouria"
             className="w-full h-[350px] sm:h-[500px] object-cover"
           />
         </div>
-        
+
         <div className="absolute bottom-6 right-6 bg-[#121110]/95 backdrop-blur-md border border-brand-gold/20 p-5 max-w-xs hidden sm:block">
           <span className="text-[9px] uppercase tracking-widest text-brand-gold font-light block mb-1">SALON CHÉRIFIEN</span>
           <p className="font-serif italic text-xs text-stone-300 leading-relaxed">
@@ -293,7 +293,7 @@ export function SignatureDishesSection({ onOpenReserve }) {
   return (
     <section className="bg-[#121110] py-28 px-6 md:px-12 border-y border-brand-gold/10 relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom,rgba(197,155,108,0.03)_0%,transparent_60%)] pointer-events-none" />
-      
+
       <div className="max-w-7xl mx-auto space-y-20 relative z-10">
         <div className="text-center space-y-3">
           <span className="text-xs uppercase tracking-[0.35em] text-brand-gold font-light block">PATRIMOINE CULINAIRE</span>
@@ -301,7 +301,7 @@ export function SignatureDishesSection({ onOpenReserve }) {
           <div className="h-[1px] w-14 bg-gradient-to-r from-transparent via-brand-gold/50 to-transparent mx-auto mt-3" />
         </div>
 
-        <motion.div 
+        <motion.div
           variants={staggerChild}
           initial="initial"
           whileInView="whileInView"
@@ -309,19 +309,19 @@ export function SignatureDishesSection({ onOpenReserve }) {
           className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10"
         >
           {signatures.map((dish) => (
-            <motion.div 
+            <motion.div
               key={dish.name}
               variants={fUp}
               className="bg-[#0b0a09] border border-white/5 group hover:border-brand-gold/30 transition-all duration-500 flex flex-col justify-between"
             >
               {/* Image with zoom and soft overlay */}
               <div className="overflow-hidden relative h-[260px] bg-black">
-                <motion.img 
+                <motion.img
                   initial={{ scale: 1.05, filter: "brightness(0.7) contrast(1.05)" }}
                   whileHover={{ scale: 1.1, filter: "brightness(0.85) contrast(1.1)" }}
                   transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-                  src={dish.img} 
-                  alt={dish.name} 
+                  src={dish.img}
+                  alt={dish.name}
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute top-4 left-4 bg-brand-dark/95 border border-brand-gold/40 px-3 py-1.5 font-serif text-[10px] uppercase tracking-widest text-brand-gold backdrop-blur-sm">
@@ -342,9 +342,9 @@ export function SignatureDishesSection({ onOpenReserve }) {
                     {dish.desc}
                   </p>
                 </div>
-                
+
                 <div className="pt-4 border-t border-white/5 flex items-center justify-between">
-                  <button 
+                  <button
                     onClick={onOpenReserve}
                     className="text-brand-gold hover:text-brand-cream transition-colors text-[10px] uppercase tracking-widest font-medium flex items-center gap-1.5 cursor-pointer group/btn"
                   >
@@ -358,8 +358,8 @@ export function SignatureDishesSection({ onOpenReserve }) {
         </motion.div>
 
         <div className="text-center pt-4">
-          <Link 
-            to="/la-carte" 
+          <Link
+            to="/la-carte"
             className="bg-transparent border border-brand-gold/40 text-brand-gold hover:bg-brand-gold hover:text-brand-dark px-10 py-4 font-serif text-xs uppercase tracking-widest transition-all duration-500 inline-block font-medium rounded-none"
           >
             Consulter toute la carte
@@ -388,7 +388,7 @@ export function GallerySection() {
           <div className="h-[1px] w-14 bg-gradient-to-r from-transparent via-brand-gold/50 to-transparent mx-auto mt-3" />
         </div>
 
-        <motion.div 
+        <motion.div
           variants={staggerChild}
           initial="initial"
           whileInView="whileInView"
@@ -396,17 +396,17 @@ export function GallerySection() {
           className="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[260px] sm:auto-rows-[320px]"
         >
           {items.map((img, idx) => (
-            <motion.div 
+            <motion.div
               key={idx}
               variants={fUp}
               className={`${img.size} overflow-hidden relative group border border-white/5 bg-black`}
             >
-              <motion.img 
+              <motion.img
                 initial={{ scale: 1.05, filter: "brightness(0.7) contrast(1.02)" }}
                 whileHover={{ scale: 1.08, filter: "brightness(0.85) contrast(1.08)" }}
                 transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
-                src={img.src} 
-                alt={img.label} 
+                src={img.src}
+                alt={img.label}
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0b0a09] via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400 flex items-end p-6 z-10">
@@ -428,7 +428,7 @@ export function EventsSection() {
   return (
     <section className="bg-[#121110] border-t border-brand-gold/15 grid grid-cols-1 lg:grid-cols-12 overflow-hidden">
       {/* Text column */}
-      <motion.div 
+      <motion.div
         variants={fRight}
         initial="initial"
         whileInView="whileInView"
@@ -446,7 +446,7 @@ export function EventsSection() {
         <p className="text-stone-200 font-normal text-sm sm:text-base leading-relaxed">
           Pour vos comités de direction, anniversaires, mariages ou dîners de relations publiques, le Mansouria s'adapte à vos désirs. Privatisez nos espaces tamisés et découvrez nos formules cocktails à partager, nos banquets gourmets et nos rituels de service traditionnels.
         </p>
-        
+
         <ul className="space-y-3 pt-2 text-xs sm:text-sm text-stone-200 font-normal">
           <li className="flex items-center gap-3">
             <div className="w-1.5 h-1.5 rounded-full bg-brand-gold" />
@@ -463,8 +463,8 @@ export function EventsSection() {
         </ul>
 
         <div className="pt-4">
-          <Link 
-            to="/receptions-privatisation" 
+          <Link
+            to="/receptions-privatisation"
             className="inline-flex items-center gap-2 group text-xs uppercase tracking-widest text-brand-gold hover:text-brand-cream transition-colors font-medium"
           >
             <span>Faire une demande de devis</span>
@@ -474,20 +474,20 @@ export function EventsSection() {
       </motion.div>
 
       {/* Image column */}
-      <motion.div 
+      <motion.div
         variants={fLeft}
         initial="initial"
         whileInView="whileInView"
         viewport={{ once: true }}
         className="relative h-[300px] sm:h-[450px] lg:h-auto overflow-hidden lg:col-span-5 bg-black"
       >
-        <motion.img 
+        <motion.img
           initial={{ scale: 1.08 }}
           whileInView={{ scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 1.8 }}
-          src="/images/Pasted image (4).png" 
-          alt="Art de la table marocaine Mansouria" 
+          src="/images/Pasted image (4).png"
+          alt="Art de la table marocaine Mansouria"
           className="absolute inset-0 w-full h-full object-cover filter brightness-75 contrast-105"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#121110]/95 via-transparent to-transparent hidden lg:block" />
@@ -502,14 +502,14 @@ export function ContactCTASection({ onOpenReserve }) {
     <section className="py-28 px-6 text-center bg-[#0b0a09] relative overflow-hidden border-t border-brand-gold/10">
       {/* Background soft light */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(197,155,108,0.03)_0%,transparent_75%)] pointer-events-none" />
-      
+
       <div className="max-w-4xl mx-auto space-y-10 relative z-10">
         <span className="text-xs uppercase tracking-[0.35em] text-brand-gold font-light block">L'ART DU PARTAGE</span>
         <h2 className="font-serif text-3xl sm:text-5xl text-brand-cream font-light tracking-wide">
           Prendre Place à Notre Table
         </h2>
         <div className="h-[1px] w-14 bg-gradient-to-r from-transparent via-brand-gold/50 to-transparent mx-auto" />
-        
+
         <p className="text-stone-200 font-normal text-sm sm:text-base leading-relaxed max-w-xl mx-auto">
           Pour garantir la fraîcheur de notre semoule roulée à la main et de notre pigeon confit, les places à notre table sont limitées. Confiez-nous votre table et vivez un moment d'exception.
         </p>
@@ -523,7 +523,7 @@ export function ContactCTASection({ onOpenReserve }) {
             <span className="text-brand-cream font-medium">Adresse</span>
             <span>60 Rue de Charonne, 75011 Paris</span>
           </div>
-          
+
           <div className="flex flex-col items-center gap-2">
             <div className="border border-brand-gold/25 p-2 rounded-full mb-1">
               <Phone className="w-4 h-4 text-brand-gold" />
@@ -531,7 +531,7 @@ export function ContactCTASection({ onOpenReserve }) {
             <span className="text-brand-cream font-medium">Téléphone</span>
             <a href="tel:0611157350" className="hover:text-brand-gold transition-colors font-normal">06 11 15 73 50</a>
           </div>
-          
+
           <div className="flex flex-col items-center gap-2">
             <div className="border border-brand-gold/25 p-2 rounded-full mb-1">
               <Clock className="w-4 h-4 text-brand-gold" />
@@ -543,7 +543,7 @@ export function ContactCTASection({ onOpenReserve }) {
 
         {/* Action CTAs */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4 w-full sm:w-auto">
-          <motion.button 
+          <motion.button
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
             onClick={onOpenReserve}
@@ -551,8 +551,8 @@ export function ContactCTASection({ onOpenReserve }) {
           >
             Réserver en ligne
           </motion.button>
-          
-          <Link 
+
+          <Link
             to="/contact"
             className="w-full sm:w-auto border border-white/20 hover:border-brand-gold hover:bg-white/5 text-white hover:text-brand-gold px-12 py-4.5 font-serif text-xs uppercase tracking-widest transition-all duration-300 rounded-none text-center"
           >
